@@ -1,0 +1,84 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Otimização - by Kauan</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: red;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+        }
+        select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Painel de Otimização</h1>
+    <p>by Kauan</p>
+
+    <label for="fps">Escolha a taxa de quadros:</label>
+    <select id="fps">
+        <option value="120">120 FPS</option>
+        <option value="90">90 FPS</option>
+        <option value="60">60 FPS</option>
+        <option value="30">30 FPS</option>
+    </select>
+
+    <label for="resolucao">Escolha a resolução:</label>
+    <select id="resolucao">
+        <option value="1920x1080">1920x1080</option>
+        <option value="1280x720">1280x720</option>
+        <option value="800x600">800x600</option>
+        <option value="640x480">640x480</option>
+    </select>
+
+    <label for="forca">Forçar taxa de atualização:</label>
+    <select id="forca">
+        <option value="60">60 Hz</option>
+        <option value="120">120 Hz</option>
+        <option value="144">144 Hz</option>
+    </select>
+
+    <button id="mostrarInfo">Mostrar Informações do Celular</button>
+    <div id="infoCelular" style="margin-top: 10px;"></div>
+</div>
+
+<script>
+    document.getElementById('mostrarInfo').addEventListener('click', function() {
+        // Aqui você pode adicionar o código para coletar informações do dispositivo
+        const info = `
+            <p><strong>Informações do Celular:</strong></p>
+            <p>Modelo: ${navigator.userAgent}</p>
+            <p>Plataforma: ${navigator.platform}</p>
+            <p>Versão: ${navigator.appVersion}</p>
+        `;
+        document.getElementById('infoCelular').innerHTML = info;
+    });
+
+    // Adicione a lógica para as configurações de FPS, resolução e taxa de atualização aqui
+</script>
+
+</body>
+</html>
+```
+
